@@ -1,0 +1,6 @@
+.idea
+node_modules
+
+# Ignore service account key
+serviceAccountKey.json
+

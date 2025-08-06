@@ -1,0 +1,9 @@
+{
+  "notification": {
+    "title": "Data from JSON",
+    "body": "This message is loaded from an external file!"
+  },
+  "data": {
+    "source": "notification.json"
+  }
+}

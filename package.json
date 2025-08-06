@@ -1,0 +1,13 @@
+{
+  "name": "fcm-sender",
+  "version": "0.0.1",
+  "main": "index.js",
+  "author": "Vu Quang Huy <vquanghuy@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.4.0"
+  }
+}
