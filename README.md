@@ -6,7 +6,7 @@ The `serviceAccountKey.json` file contains sensitive credentials that grant admi
 
 ## Configuration Files
 
-You will need to create and populate two configuration files in the root of your `fcm-multicast-sender` directory:
+You will need to create and populate two configuration files in the root of your `fcm-sender` directory:
 
 ### `notification.json`
 
@@ -18,7 +18,7 @@ This file should contain one Firebase device registration token per line. The sc
 
 ## Usage
 
-Once your `notification.json` and `device-tokens.txt` files are correctly configured, and you have completed the basic project setup (installing Node.js, Yarn, Firebase Admin SDK, and placing your `serviceAccountKey.json`), you can send notifications by simply running:
+Once your `notification.json` and `device-tokens.txt` files are correctly configured, you can send notifications by simply running:
 
 ```
 yarn start
